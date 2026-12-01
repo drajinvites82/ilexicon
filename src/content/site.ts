@@ -17,7 +17,7 @@ export const site = {
 
   emails: {
     ideas: 'ideas@ilexicon.com',
-    careers: 'careers@ilexicon.com',
+    careers: 'careers@ilexicon.com',   // not shown anywhere while we aren't hiring (see README)
   },
 
   /** The only address and phone on the site (spec §0, §4.2). */
