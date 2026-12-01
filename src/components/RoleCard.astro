@@ -1,0 +1,28 @@
+---
+/** Careers card. Rendered from src/content/roles.ts; a skill area, not a vacancy, so no apply action. */
+import type { Role } from '../content/roles';
+interface Props { role: Role }
+const { role } = Astro.props;
+---
+<article class="role-card" data-reveal>
+  <h3 class="h3">{role.title}</h3>
+  <p class="text-ink">{role.skills.join(', ')}</p>
+  <p class="text-ink-2">{role.summary}</p>
+</article>
+
+<style>
+  .role-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+  }
+  @media (max-width: 767.98px) {
+    .role-card {
+      padding: 24px;
+    }
+  }
+</style>

@@ -22,7 +22,7 @@ back, and what to know about the server: [DEPLOY.md](DEPLOY.md).
 ## Where things live
 
 - `src/content/site.ts` — name, office, phone, emails, founding year, © entity, contact form endpoint, privacy-link flag.
-- `src/content/jobs.ts` — the standing positions on `/careers`. An empty array shows "No open positions" and hides the Home hiring strip.
+- `src/content/roles.ts` — the roles we hire for, listed on `/careers`. These are skill areas, not open vacancies: no apply buttons, and nothing on Home.
 - `src/content/services.ts` — the four services (Home cards and `/services` sections).
 - `src/styles/tokens.css` — design tokens, including `--logo-orange`. Edit values here only.
 - `src/layouts/Base.astro` — HTML shell: meta, canonical, Open Graph, skip link, Nav, Footer, scripts.
